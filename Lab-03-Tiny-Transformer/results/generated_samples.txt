@@ -1,0 +1,48 @@
+Base Model Generation:
+
+Prompt: One sunny morning
+One sunny morning with the gothing anymelized. 
+
+Mom want. 
+
+And showe happiding, they to fork. He usisaddy that to the friest. Pe thank so the was very and day, amy that she paways a cup. The b little fell rappy boy 
+
+Prompt: In a quiet forest
+In a quiet forest Lily was tur opect her wome. She light reashe was the maked baing arted ofterst the wanted to going to time to bog."
+
+Lily rlappy home was alle meaking they the breceaw a cad. She had the prom a grap
+
+
+Temperature Comparison:
+
+Temperature: 0.5
+One sunny morning poide, a bick in a and care and said, "You lee a little little of the was a big and said. She said, "It's and saide in the booke. They fore foold said to she still the would a be 
+
+Temperature: 1.0
+One sunny morning poide, Annmay inse and cure al. She looked sspea the kiple fuele. Is was faching un tierpughed ine fulling. He wisery ball and saystooked to smarts all new aso lepanted.
+Once upon
+
+Temperature: 1.5
+One sunny morning poide, Am moreonse awing Ke if. She loopon mequook pen! " She loz'sse?" A Dan's aul viebrugabsi "Bougœtign'ts and grientstill.C alstcorfort. Mols said to shas smeparvouted brap. A
+
+
+Target-alignment Trial Sample:
+One sunny morningg3aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeewoooooo3ttt.jEYyyyyCddddddddd
+
+
+Configuration Experiment Samples
+
+Baseline: 2 layers, 2 heads, LR 0.001
+One sunny morningsoimlys im was laicinthiy hart wer and" Ebromes and The the fromy wis tooiggandent hey boont at. Re thed had was aned sa
+
+1 layer
+One sunny morning ot laveim was lame sthiy hortouer and"Orbed ther dall stand "Betre fit, il andend hould she plit therd, had way aned sa
+
+4 layers
+One sunny morning ot laved and hite ond. Lily to et torer. Whey was vir stonky. Hor. It poit andend hould she to the thed houve wand plin
+
+4 heads
+One sunny morning ot laveim was lame sthiy hirto er anc" ibed therures tot to ho tre ffto ig andents the to to the the ho ho we llaneppen
+
+Higher LR 0.01
+One sunny morning othlevein the litting fy histeres and coblong arounke other foother fing of the played Soll at was there love and a lit

@@ -1,0 +1,6 @@
+name,layers,heads,learning_rate,parameters,training_loss,validation_loss,perplexity,training_seconds,generated_sample
+"Baseline: 2 layers, 2 heads, LR 0.001",2,2,0.001,80715,2.086511166095734,2.046402621269226,7.740007226590522,3.7454596850000144,"One sunny morningsoimlys im was laicinthiy hart wer and"" Ebromes and The the fromy wis tooiggandent hey boont at. Re thed had was aned sa"
+1 layer,1,2,0.001,47243,2.1145667004585267,2.0833723068237306,8.031508005867819,2.224129522999988,"One sunny morning ot laveim was lame sthiy hortouer and""Orbed ther dall stand ""Betre fit, il andend hould she plit therd, had way aned sa"
+4 layers,4,2,0.001,147659,2.0188694155216216,1.9701666295528413,7.171871434517344,5.388607751999984,One sunny morning ot laved and hite ond. Lily to et torer. Whey was vir stonky. Hor. It poit andend hould she to the thed houve wand plin
+4 heads,2,4,0.001,80715,2.1164317083358766,2.0812824964523315,8.014741202960634,3.958007693000013,"One sunny morning ot laveim was lame sthiy hirto er anc"" ibed therures tot to ho tre ffto ig andents the to to the the ho ho we llaneppen"
+Higher LR 0.01,2,2,0.01,80715,1.5929526042938233,1.5533643305301665,4.727347819400927,3.243284953,One sunny morning othlevein the litting fy histeres and coblong arounke other foother fing of the played Soll at was there love and a lit
