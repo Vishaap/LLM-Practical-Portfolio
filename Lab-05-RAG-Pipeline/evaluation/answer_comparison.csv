@@ -1,0 +1,55 @@
+﻿Question ID,Mode,Question,Reference answer,Generated answer,Expected details matched,Expected-detail coverage (%),Source pages,Retrieval latency (ms)
+Q1,vector_rerank,Which degrees are listed as UGC and Ministry of Higher Education approved by NSBM?,BSc in Management Information Systems (Special); BSc (Hons) in Software Engineering; BSc (Hons) in Computer Science; BSc (Hons) in Computer Networks; BSc in Multimedia.,"According to the retrieved context, the following degrees are listed as UGC and Ministry of Higher Education approved by NSBM:
+
+1. BSc in Management Information Systems (Special)
+2. BSc (Hons) in Software Engineering
+3. BSc (Hons) in Computer Science
+4. BSc (Hons) in Computer Networks
+5. BSc in Multimedia
+
+These degrees are mentioned in multiple sources, including [Source 1], [Source 2], [Source 3], and [Source 4].",BSc in Management Information Systems (Special) | BSc (Hons) in Software Engineering | BSc (Hons) in Computer Science | BSc (Hons) in Computer Networks | BSc in Multimedia,100.0,"5, 18, 15, 9, 12",5391.75
+Q1,hybrid_rerank,Which degrees are listed as UGC and Ministry of Higher Education approved by NSBM?,BSc in Management Information Systems (Special); BSc (Hons) in Software Engineering; BSc (Hons) in Computer Science; BSc (Hons) in Computer Networks; BSc in Multimedia.,"According to the retrieved context, the following degrees are listed as UGC and Ministry of Higher Education approved by NSBM:
+
+1. BSc in Management Information Systems (Special)
+2. BSc (Hons) in Software Engineering
+3. BSc (Hons) in Computer Science
+4. BSc (Hons) in Computer Networks
+5. BSc in Multimedia
+
+These degrees are mentioned in multiple sources, including [Source 1], [Source 2], [Source 3], and [Source 4].",BSc in Management Information Systems (Special) | BSc (Hons) in Software Engineering | BSc (Hons) in Computer Science | BSc (Hons) in Computer Networks | BSc in Multimedia,100.0,"5, 18, 15, 9, 12",6836.82
+Q2,vector_rerank,How long is the BSc in Multimedia degree?,The BSc in Multimedia is a three-year degree programme.,"According to the retrieved context, the BSc in Multimedia degree is a 3-year degree program.",,0.0,"18, 18, 15, 15, 9",6249.7
+Q2,hybrid_rerank,How long is the BSc in Multimedia degree?,The BSc in Multimedia is a three-year degree programme.,"According to the retrieved context, the BSc in Multimedia degree is a 3-year degree program.",,0.0,"18, 18, 15, 15, 9",13541.87
+Q3,vector_rerank,What academic progression is listed for the BSc in Multimedia?,"MSc, PhD.","According to the retrieved context, the academic progression for the BSc in Multimedia is:
+
+MSc, PhD",MSc | PhD,100.0,"18, 18, 12, 5, 9",10778.12
+Q3,hybrid_rerank,What academic progression is listed for the BSc in Multimedia?,"MSc, PhD.","According to the retrieved context, the academic progression for the BSc in Multimedia is:
+
+MSc, PhD",MSc | PhD,100.0,"18, 18, 12, 5, 9",17552.94
+Q4,vector_rerank,Which core modules are listed in Year 4 of the BSc (Honours) in Computer Science?,CS403.3 Artificial Intelligence; CS402.3 Computer Graphics and Visualization; CS404.3 Parallel and Distributed Computing; CS401.6 CS Honours Award Project.,The retrieved context does not provide information on the specific core modules listed in Year 4 of the BSc (Honours) in Computer Science.,,0.0,"12, 15, 9, 15, 12",9083.19
+Q4,hybrid_rerank,Which core modules are listed in Year 4 of the BSc (Honours) in Computer Science?,CS403.3 Artificial Intelligence; CS402.3 Computer Graphics and Visualization; CS404.3 Parallel and Distributed Computing; CS401.6 CS Honours Award Project.,The retrieved context does not provide information on the specific core modules listed in Year 4 of the BSc (Honours) in Computer Science.,,0.0,"12, 15, 9, 15, 12",10508.14
+Q5,vector_rerank,Which modules are included in Year 3 of the BSc (Honours) in Computer Science?,Advanced Database Management Systems; Mobile Application Development; Internship; Social Issues and Professional Practice; Advanced Mathematics for Computing; Computational Theory; Programming Languages and Compiler Design; Wireless Technologies and Network Programming; Information Assurance and Security; Software Process Management; Cryptography.,"Unfortunately, the retrieved context does not provide information on the specific modules included in Year 3 of the BSc (Honours) in Computer Science. 
+
+The context only mentions that during the third year, students learn IT-business oriented modules along with mandatory industry placement. However, it does not specify the exact modules included in this part of the program.",,0.0,"12, 15, 6, 9, 12",8288.89
+Q5,hybrid_rerank,Which modules are included in Year 3 of the BSc (Honours) in Computer Science?,Advanced Database Management Systems; Mobile Application Development; Internship; Social Issues and Professional Practice; Advanced Mathematics for Computing; Computational Theory; Programming Languages and Compiler Design; Wireless Technologies and Network Programming; Information Assurance and Security; Software Process Management; Cryptography.,"Unfortunately, the retrieved context does not provide information on the specific modules included in Year 3 of the BSc (Honours) in Computer Science. 
+
+The context only mentions that during the third year, students learn IT-business oriented modules along with mandatory industry placement. However, it does not specify the exact modules included in this part of the program.",,0.0,"12, 15, 6, 9, 12",9924.34
+Q6,vector_rerank,What are the career prospects listed for the BSc (Honours) in Software Engineering?,Software Engineer; Systems Analyst; Quality Assurance Engineer; UI Engineer; System Support Engineer; Web Design.,"According to the retrieved context, the career prospects listed for the BSc (Honours) in Software Engineering are:
+
+1. Software Engineer
+2. Systems Analyst
+3. Quality Assurance Engineer
+4. UI Engineer
+5. System Support Engineer
+6. Web Design
+
+This information is consistent across all retrieved sources, including [Source 1], [Source 2], and [Source 4].",Software Engineer | Systems Analyst | Quality Assurance Engineer | UI Engineer | System Support Engineer | Web Design,100.0,"9, 6, 15, 9, 12",6198.23
+Q6,hybrid_rerank,What are the career prospects listed for the BSc (Honours) in Software Engineering?,Software Engineer; Systems Analyst; Quality Assurance Engineer; UI Engineer; System Support Engineer; Web Design.,"According to the retrieved context, the career prospects listed for the BSc (Honours) in Software Engineering are:
+
+1. Software Engineer
+2. Systems Analyst
+3. Quality Assurance Engineer
+4. UI Engineer
+5. System Support Engineer
+6. Web Design
+
+This information is consistent across all retrieved sources, including [Source 1], [Source 2], and [Source 4].",Software Engineer | Systems Analyst | Quality Assurance Engineer | UI Engineer | System Support Engineer | Web Design,100.0,"9, 6, 15, 9, 12",8288.37

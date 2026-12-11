@@ -1,0 +1,31 @@
+Question,Mode,Expected phrases found,Expected phrases,Phrase coverage,Question hit,Retrieval time (ms)
+Which degrees are listed as UGC and Ministry o...,vector,5,5,1.0,True,1633.84
+Which degrees are listed as UGC and Ministry o...,vector_rerank,5,5,1.0,True,7469.45
+Which degrees are listed as UGC and Ministry o...,bm25,5,5,1.0,True,1524.51
+Which degrees are listed as UGC and Ministry o...,hybrid,5,5,1.0,True,3270.67
+Which degrees are listed as UGC and Ministry o...,hybrid_rerank,5,5,1.0,True,8022.59
+How long is the BSc in Multimedia degree?,vector,1,1,1.0,True,1619.49
+How long is the BSc in Multimedia degree?,vector_rerank,1,1,1.0,True,5654.05
+How long is the BSc in Multimedia degree?,bm25,1,1,1.0,True,1275.14
+How long is the BSc in Multimedia degree?,hybrid,1,1,1.0,True,3138.32
+How long is the BSc in Multimedia degree?,hybrid_rerank,1,1,1.0,True,7145.01
+What academic progression is listed for the BS...,vector,1,1,1.0,True,1501.82
+What academic progression is listed for the BS...,vector_rerank,1,1,1.0,True,5848.18
+What academic progression is listed for the BS...,bm25,1,1,1.0,True,1455.26
+What academic progression is listed for the BS...,hybrid,1,1,1.0,True,3396.35
+What academic progression is listed for the BS...,hybrid_rerank,1,1,1.0,True,7229.85
+Which core modules are listed in Year 4 of the...,vector,0,4,0.0,False,1582.34
+Which core modules are listed in Year 4 of the...,vector_rerank,0,4,0.0,False,6038.81
+Which core modules are listed in Year 4 of the...,bm25,0,4,0.0,False,1572.24
+Which core modules are listed in Year 4 of the...,hybrid,0,4,0.0,False,4526.04
+Which core modules are listed in Year 4 of the...,hybrid_rerank,0,4,0.0,False,9339.17
+Which modules are included in Year 3 of the BS...,vector,1,4,0.25,True,2217.72
+Which modules are included in Year 3 of the BS...,vector_rerank,0,4,0.0,False,9911.24
+Which modules are included in Year 3 of the BS...,bm25,0,4,0.0,False,2186.36
+Which modules are included in Year 3 of the BS...,hybrid,0,4,0.0,False,4702.62
+Which modules are included in Year 3 of the BS...,hybrid_rerank,0,4,0.0,False,10997.02
+What are the career prospects listed for the B...,vector,3,3,1.0,True,1625.08
+What are the career prospects listed for the B...,vector_rerank,3,3,1.0,True,7206.22
+What are the career prospects listed for the B...,bm25,3,3,1.0,True,2087.8
+What are the career prospects listed for the B...,hybrid,3,3,1.0,True,4165.82
+What are the career prospects listed for the B...,hybrid_rerank,3,3,1.0,True,10188.34

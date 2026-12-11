@@ -1,0 +1,6 @@
+Mode,Recall_at_5,MRR,Average_phrase_coverage,Question_hit_rate,Average_retrieval_latency_ms
+bm25,66.7,0.583,66.7,66.7,911.33
+hybrid,66.7,0.583,66.7,66.7,2136.02
+hybrid_rerank,66.7,0.583,66.7,66.7,6130.44
+vector,66.7,0.5,70.8,83.3,1365.14
+vector_rerank,66.7,0.583,66.7,66.7,5445.36
